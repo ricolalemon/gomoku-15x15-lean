@@ -1,0 +1,39 @@
+Board.lean: OK
+CheckTree.lean: OK
+Checks.lean: OK
+Count.lean: OK
+EXAMPLE.md: OK
+Fork.lean: OK
+Game.lean: OK
+Gaps.lean: OK
+Geometry.lean: OK
+Grid.lean: OK
+Mirror.lean: OK
+PROOF.md: OK
+Piece.lean: OK
+Planes.lean: OK
+QUICKSTART_ZH.md: OK
+README.md: OK
+Rates.lean: OK
+Reps.lean: OK
+Required.lean: OK
+State.lean: OK
+Threat.lean: OK
+Value.lean: OK
+Victory.lean: OK
+audit.py: OK
+build.py: OK
+example81.csv: OK
+example81.py: OK
+lean-toolchain: OK
+plain.cpp: OK
+plain.p.xz: OK
+replies35.csv: OK
+split.py: OK
+trace81.py: OK
+79 N13 Black finishing squares N9 N14
+81 N14 Black five N10 N11 N12 N13 N14
+PASS one legal line; 35 classes / 224 replies; checked offsets: True
+7f50bbd48602b25c63cc29888a5171a4a7d9e86f7472a6e62a90642a9b26c397  example81.csv
+5c9331e7cae5cd4f80a900479f639f29f8ca7bd0701ddc1451cbe88ad7b1c430  replies35.csv
+5c7b15b29d272537f2db17d7a5371e4d7694f3e12b9fb7184165ab0a370f5832  ../trace81.log

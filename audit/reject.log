@@ -1,0 +1,12 @@
+ACCEPT W127-control 0 guaranteed_by=81
+REJECT W127-short 1 invalid or missing move
+REJECT W127-extra 1 trailing data or I/O
+REJECT H8-again 1 occupied
+REJECT overwrite-white 1 occupied
+REJECT missing-root 1 first move
+REJECT escape-byte 1 invalid or missing move
+REJECT stricter79 1 late finish
+REJECT InvalidMove 1 `native_decide` evaluated that the proposition
+REJECT Truncated 1 `native_decide` evaluated that the proposition
+REJECT TooShort 1 `native_decide` evaluated that the proposition
+PASS C++ 1 control+7 rejections; Lean 3 real-data rejections

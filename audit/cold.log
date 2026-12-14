@@ -1,0 +1,112 @@
+e952ace426ef44a353ff696f39922d02e9a5f6abb3c82e73423ac322c353fe26  S0_15x15_Lean81_graded.zip
+Board.lean: OK
+CheckTree.lean: OK
+Checks.lean: OK
+Count.lean: OK
+EXAMPLE.md: OK
+Fork.lean: OK
+Game.lean: OK
+Gaps.lean: OK
+Geometry.lean: OK
+Grid.lean: OK
+Mirror.lean: OK
+PROOF.md: OK
+Piece.lean: OK
+Planes.lean: OK
+QUICKSTART_ZH.md: OK
+README.md: OK
+Rates.lean: OK
+Reps.lean: OK
+Required.lean: OK
+State.lean: OK
+Threat.lean: OK
+Value.lean: OK
+Victory.lean: OK
+audit.py: OK
+build.py: OK
+example81.csv: OK
+example81.py: OK
+lean-toolchain: OK
+plain.cpp: OK
+plain.p.xz: OK
+replies35.csv: OK
+split.py: OK
+trace81.py: OK
+PASS literal 49648963 9a429294efb48d83175d9e4601842f5dc15f77c37b542e5665310d49e29a5c9a
+nodes=49648962 five=0 immediate=2819673530 fork=7566127165 max_explicit_ply=79 guaranteed_by=81
+VERIFIED EMPTY BOARD BLACK WIN
+
+PASS direct 36.457
+Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)
+checked Game
+checked Geometry
+checked Count
+checked Planes
+checked State
+checked Gaps
+checked Threat
+checked Fork
+checked Required
+checked CheckTree
+checked Piece
+byte-exact 49648963 roots 35
+PASS small tests 0.416
+checked W142 s 9.223 count 1 bytes 1628086 elapsed 9.23
+checked W143 s 9.827 count 2 bytes 3351381 elapsed 9.83
+checked W159 s 8.568 count 3 bytes 4779509 elapsed 18.4
+checked W187 s 9.223 count 4 bytes 6246582 elapsed 18.45
+checked W128 s 20.339 count 5 bytes 10363626 elapsed 20.34
+checked W127 s 21.897 count 6 bytes 14967687 elapsed 21.9
+checked W174 s 8.772 count 7 bytes 16359944 elapsed 27.22
+checked W175 s 9.073 count 8 bytes 17753321 elapsed 27.47
+checked W190 s 8.921 count 9 bytes 19102944 elapsed 29.26
+checked W160 s 8.468 count 10 bytes 20448392 elapsed 30.37
+checked W189 s 8.367 count 11 bytes 21792794 elapsed 35.59
+checked W173 s 8.368 count 12 bytes 23104578 elapsed 35.84
+checked W188 s 8.116 count 13 bytes 24403086 elapsed 37.38
+checked W176 s 8.72 count 14 bytes 25694941 elapsed 39.09
+checked W157 s 7.964 count 15 bytes 26977345 elapsed 43.55
+checked W192 s 7.914 count 16 bytes 28251871 elapsed 43.75
+checked W203 s 7.862 count 17 bytes 29513232 elapsed 45.24
+checked W202 s 7.811 count 18 bytes 30772216 elapsed 46.9
+checked W205 s 7.561 count 19 bytes 31992215 elapsed 51.31
+checked W191 s 8.114 count 20 bytes 33222542 elapsed 51.67
+checked W172 s 7.711 count 21 bytes 34438991 elapsed 52.95
+checked W144 s 7.158 count 22 bytes 35651583 elapsed 54.06
+checked W204 s 7.461 count 23 bytes 36846099 elapsed 58.78
+checked W206 s 7.31 count 24 bytes 38017029 elapsed 58.98
+checked W220 s 7.309 count 25 bytes 39176803 elapsed 60.26
+checked W219 s 7.158 count 26 bytes 40336193 elapsed 61.22
+checked W218 s 6.906 count 27 bytes 41458987 elapsed 65.68
+checked W217 s 6.856 count 28 bytes 42580230 elapsed 65.83
+checked W207 s 6.957 count 29 bytes 43701449 elapsed 67.22
+checked W158 s 6.857 count 30 bytes 44807473 elapsed 68.07
+checked W208 s 6.255 count 31 bytes 45824808 elapsed 72.09
+checked W221 s 6.708 count 32 bytes 46925656 elapsed 72.39
+checked W222 s 6.051 count 33 bytes 47927989 elapsed 73.27
+checked W223 s 5.347 count 34 bytes 48830582 elapsed 73.42
+checked W224 s 5.044 count 35 bytes 49648962 elapsed 77.13
+ORBIT_TABLE_SECONDS 0.467
+PASS parts 35 explicit 49648962 rssKB 937016
+Victory seconds 0.417
+audited G15.Board.force_iff native 0
+audited G15.base_list native 0
+audited G15.charged_reply native 0
+audited G15.run_sound native 0
+audited G15.piece_sound native 0
+audited G15.from_reps native 0
+audited G15.ordinary_win native 0
+audited G15.within81 native 0
+audited G15.after_center native 0
+audited G15.h8_forces_win native 35
+audited G15.black_wins_in_81 native 35
+audited G15.black_wins native 35
+audited G15.board_win native 35
+audited G15.board_h8 native 35
+audited G15.replies_by_ply native 35
+audited G15.outside_cross native 35
+PASS 15x15 FREESTYLE H8: BLACK FORCES FIVE IN AT MOST 81 TOTAL PLIES
+2eb262eb0e75007eefd87adf2e4f7aedc211bbb26c6e0ca61bf4ac51e219be55  logs/Victory.log
+fd34d6f4e89263e5672b4438a235748613dfba9d14abcea5fe70741634c9bc7e  logs/cpp-replay.log
+97bf1e3cfb7c7082d1cdc845c0f4c26c0f265f4364ccdb445ab89911c2b918b5  pieces.json
+replaying Victory with --fresh

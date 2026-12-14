@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "Please cite this release as software. OpenAI Codex is credited as an AI co-author; see AUTHORS.md for contributions."
+type: software
+title: "15×15 freestyle Gomoku: Black wins in at most 81 plies"
+authors:
+  - family-names: Zhang
+    given-names: Muhan
+  - name: "OpenAI Codex (AI co-author)"
+version: "1.0.0"
+date-released: 2026-12-14
+repository-code: "https://github.com/ricolalemon/gomoku-15x15-lean"
+url: "https://github.com/ricolalemon/gomoku-15x15-lean/releases/tag/v1.0.0"
